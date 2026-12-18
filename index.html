@@ -43,7 +43,8 @@
   footer{text-align:center;color:var(--muted);font-size:13px;padding:34px 16px 24px}
   @media (max-width:1080px){a.card{flex-basis:calc((100% - 48px)/4)}}
   @media (max-width:860px){a.card{flex-basis:calc((100% - 32px)/3)}}
-  @media (max-width:560px){.rowbreak{display:none}a.card{flex-basis:calc((100% - 16px)/2);padding:18px 10px 14px}.icon{width:54px;height:54px;font-size:27px}#menu h1{font-size:24px}}
+  @media (max-width:860px){.rowbreak{display:none}}
+  @media (max-width:560px){a.card{flex-basis:calc((100% - 16px)/2);padding:18px 10px 14px}.icon{width:54px;height:54px;font-size:27px}#menu h1{font-size:24px}}
 
   /* หน้า dashboard */
   #view{display:none;flex-direction:column;height:100%}
@@ -96,7 +97,7 @@
     <p>รวมทุก Dashboard ไว้ในที่เดียว</p>
   </header>
   <section class="sec">
-    <div class="secTitle">⚙️ Auto Dashboards <span class="n">6</span></div>
+    <div class="secTitle">⚙️ Auto Dashboards <span class="n">7</span></div>
     <main class="grid">
     <a class="card" style="--c:#2f7df6" href="#stock" data-src="https://huanext.github.io/AutoStock/" data-name="📦 Auto Stock">
       <div class="icon">📦</div><h2>Auto Stock</h2><p>Stock Balance &amp; Stock Cover Week</p><div class="go">เปิด Dashboard →</div>
@@ -107,9 +108,12 @@
     <a class="card" style="--c:#2b9a66" href="#checklist" data-src="https://huanext.github.io/AutoChecklist/" data-name="✅ Auto Checklist">
       <div class="icon">✅</div><h2>Auto Checklist</h2><p>Retail Checklist Report</p><div class="go">เปิด Dashboard →</div>
     </a>
-    <div class="rowbreak"></div>
     <a class="card" style="--c:#7c3aed" href="#tolgap" data-src="https://huanext.github.io/TOL-GAP/" data-name="📉 TOL GAP">
       <div class="icon">📉</div><h2>TOL GAP</h2><p>TOL GAP Installation · WW Shop</p><div class="go">เปิด Dashboard →</div>
+    </a>
+    <div class="rowbreak"></div>
+    <a class="card" style="--c:#9B0000" href="#devicefocus" data-src="https://huanext.github.io/Device-Focus-UPC-I/" data-name="📱 Device Focus UPC I">
+      <div class="icon">📱</div><h2>Device Focus UPC I</h2><p>ยอดขาย Target &amp; Stock รุ่น Focus</p><div class="go">เปิด Dashboard →</div>
     </a>
     <a class="card" style="--c:#4263eb" href="#compare" data-src="https://huanext.github.io/Compare/" data-name="⚖️ Compare">
       <div class="icon">⚖️</div><h2>Compare</h2><p>เปรียบเทียบข้อมูล</p><div class="go">เปิด Dashboard →</div>
@@ -120,13 +124,10 @@
     </main>
   </section>
   <section class="sec">
-    <div class="secTitle">📈 ยอดขาย &amp; Performance <span class="n">5</span></div>
+    <div class="secTitle">📈 ยอดขาย &amp; Performance <span class="n">4</span></div>
     <main class="grid">
     <a class="card" style="--c:#0c9aa8" href="#upc" data-src="https://huanext.github.io/All_Dashboard_UPC_I/" data-name="🗂️ All Dashboard UPC I">
       <div class="icon">🗂️</div><h2>All Dashboard UPC I</h2><p>รวม Dashboard UPC I</p><div class="go">เปิด Dashboard →</div>
-    </a>
-    <a class="card" style="--c:#9B0000" href="#devicefocus" data-src="https://huanext.github.io/Device-Focus-UPC-I/" data-name="📱 Device Focus UPC I">
-      <div class="icon">📱</div><h2>Device Focus UPC I</h2><p>ยอดขาย Target &amp; Stock รุ่น Focus</p><div class="go">เปิด Dashboard →</div>
     </a>
     <a class="card" style="--c:#f08c00" href="#prepay" data-src="https://fcaeg.github.io/prepay-dashboard/" data-name="📶 Prepay Dashboard">
       <div class="icon">📶</div><h2>Prepay Dashboard</h2><p>ยอดขาย &amp; สต็อกซิมเติมเงิน</p><div class="go">เปิด Dashboard →</div>
